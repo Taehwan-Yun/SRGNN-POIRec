@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# README 성능 비교표와 결과표를 다시 만듭니다: (SRGNN 설정 4개 + 비교 모델 3개) × seed 0–9 = 70런을 표와 같은 설정(CPU)으로
+# README 성능 비교표와 EXPERIMENTS.md 결과표를 다시 만듭니다: (SRGNN 설정 4개 + 비교 모델 3개) × seed 0–9 = 70런을 표와 같은 설정(CPU)으로
 # 학습합니다(CPU에서 10분 안팎).
 # 저장소 루트에서:  bash experiments.sh
 # - 결과: $OUT/valid/SRGNN/run_<seed>/ (기본값: config/models/SRGNN.yaml의 튜닝한 설정, 검증 셋으로 epoch 선택),
