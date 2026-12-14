@@ -1,7 +1,7 @@
 """Command-line arguments of run.py. The defaults here are the code defaults: the settings of the original notebook,
-except the learning-rate schedule (--lr, --lr_dc, --lr_dc_step), which was tuned on the validation set (README, lr_sweep.sh);
-run.py fills the options not given on the command line from config/config.yaml (the same values) and
-config/models/<model>.yaml (utils/setup.py). Each model's own settings are in its yaml file: SRGNN's tuned batch size,
+except the learning-rate schedule (--lr, --lr_dc, --lr_dc_step), which was tuned on the validation set
+(EXPERIMENTS.md, lr_sweep.sh); run.py fills the options not given on the command line from config/config.yaml (the same
+values) and config/models/<model>.yaml (utils/setup.py). Each model's own settings are in its yaml file: SRGNN's tuned batch size,
 learning rate and L2 (config/models/SRGNN.yaml, hp_sweep.sh) and the comparison models' (GRU4Rec.yaml, ItemKNN.yaml, BPRMF.yaml), so
 --config none gives the code defaults below, for SRGNN the settings before that tuning."""
 import argparse

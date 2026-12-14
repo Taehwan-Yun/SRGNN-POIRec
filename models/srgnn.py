@@ -36,7 +36,7 @@ class GNN(nn.Module):
         # Never used in forward (as in the reference code), so it keeps its initial values. Kept on purpose: every layer
         # draws from the torch RNG when it is built, before reset_parameters() redraws all weights, so removing it would
         # change the initial weights of every seed: a seed would no longer give the reference code's initial weights, and
-        # every result in README (including which seeds stall) would move.
+        # every result in README and EXPERIMENTS.md (including which seeds stall) would move.
         self.linear_edge_f = nn.Linear(self.hidden_size, self.hidden_size, bias=True)
 
     def cell(self, A, hidden):
